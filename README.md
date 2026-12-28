@@ -1,14 +1,33 @@
+<img src="brand/header.webp" width="100%" alt="Find the number that matters. Behaa Jumaa, MEAL and data analyst. Power BI, SQL, Python, R, spreadsheets.">
+
 # Hi, I'm Behaa Jumaa
 
 I turn program data into decisions. I've spent 8 years at Jusoor, working on education programs for Syrian children and youth, and I build indicator frameworks, clean data models and Power BI dashboards.
 
-| Project | What it found | Tools |
-|---|---|---|
-| **[Aid Worker Security](https://github.com/Behaajumaa/humanitarian-aid-worker-security)** ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9)) | 89% of aid workers affected were national staff | SQL, Python, Power BI |
-| **[HR Workforce](https://github.com/Behaajumaa/hr-workforce-analytics)** ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiYjYyYTExODItMTBiNS00NGYzLWIwYWMtZDYzN2M5NWFhMWY5IiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9)) | 61% of Google Search hires left, against 16% of referrals | Python, Power BI |
-| **[Customer Churn](https://github.com/Behaajumaa/customer-churn-analysis)** | Month-to-month contracts make up 89% of churn | Python, Figma, Power BI |
-| **[Retail Sales](https://github.com/Behaajumaa/retail-sales-performance)** | Large baskets are 30% of orders but 49% of revenue | Python, Figma, Power BI |
-| **[Syria Population](https://github.com/Behaajumaa/syria-population-dashboard)** (synthetic data) | 28 million rows in a one-page report | MySQL, Python, Power BI |
+## Projects
+
+<table>
+<tr>
+<td width="42%"><a href="https://github.com/Behaajumaa/humanitarian-aid-worker-security"><img src="brand/card-humanitarian-aid-worker-security.webp" width="100%" alt="Aid Worker Security project"></a></td>
+<td><strong><a href="https://github.com/Behaajumaa/humanitarian-aid-worker-security">Aid Worker Security</a></strong><br>89% of aid workers affected were national staff<br><br>SQL, Python, Power BI<br><a href="https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9">Open the live dashboard</a></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/Behaajumaa/hr-workforce-analytics"><img src="brand/card-hr-workforce-analytics.webp" width="100%" alt="HR Workforce project"></a></td>
+<td><strong><a href="https://github.com/Behaajumaa/hr-workforce-analytics">HR Workforce</a></strong><br>61% of Google Search hires left, against 16% of referrals<br><br>Python, Power BI<br><a href="https://app.powerbi.com/view?r=eyJrIjoiYjYyYTExODItMTBiNS00NGYzLWIwYWMtZDYzN2M5NWFhMWY5IiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9">Open the live dashboard</a></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/Behaajumaa/customer-churn-analysis"><img src="brand/card-customer-churn-analysis.webp" width="100%" alt="Customer Churn project"></a></td>
+<td><strong><a href="https://github.com/Behaajumaa/customer-churn-analysis">Customer Churn</a></strong><br>Month-to-month contracts make up 89% of churn<br><br>Python, Figma, Power BI</td>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/Behaajumaa/retail-sales-performance"><img src="brand/card-retail-sales-performance.webp" width="100%" alt="Retail Sales project"></a></td>
+<td><strong><a href="https://github.com/Behaajumaa/retail-sales-performance">Retail Sales</a></strong><br>Large baskets are 30% of orders but 49% of revenue<br><br>Python, Figma, Power BI</td>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/Behaajumaa/syria-population-dashboard"><img src="brand/card-syria-population-dashboard.webp" width="100%" alt="Syria Population project"></a></td>
+<td><strong><a href="https://github.com/Behaajumaa/syria-population-dashboard">Syria Population</a></strong><br>28 million rows in a one-page report (synthetic data)<br><br>MySQL, Python, Power BI</td>
+</tr>
+</table>
 
 **Certificates:** Google Data Analytics, IBM Data Analysis with Python, Michigan Python for Everybody
 
