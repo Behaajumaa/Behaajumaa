@@ -25,7 +25,7 @@ I turn program data into decisions. I've spent 8 years at Jusoor, working on edu
 </tr>
 <tr>
 <td width="42%"><a href="https://github.com/Behaajumaa/syria-population-dashboard"><img src="brand/card-syria-population-dashboard.webp" width="100%" alt="Syria Population project"></a></td>
-<td><strong><a href="https://github.com/Behaajumaa/syria-population-dashboard">Syria Population</a></strong><br>28 million rows in a one-page report (synthetic data)<br><br>MySQL, Python, Power BI</td>
+<td><strong><a href="https://github.com/Behaajumaa/syria-population-dashboard">Syria Population</a></strong><br>33.5 million synthetic records in a one-page report that loads in seconds<br><br>MySQL, Python, Power BI<br><a href="https://app.powerbi.com/view?r=eyJrIjoiYTc3Y2U0NDYtNDJmMS00ODJhLWFmNTMtOTBmZjNlN2E1ZTQ4IiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9">Open the live dashboard</a></td>
 </tr>
 </table>
 
